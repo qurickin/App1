@@ -1,0 +1,6 @@
+{
+  "name": "Qurick",
+  "description": "Assam BA Degree Study Portal — Assamese & English notes, solved Q&As, syllabus tracker, exam notices, college festivals, PDFs, and scheduled admin publishing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
